@@ -135,3 +135,14 @@ p { margin: 0 0 17px; }
   .cv-content .timed-list li { display: block; padding: 7px 0; }
   .cv-content .time { margin-bottom: 3px; }
 }
+
+/* Justified talk titles and venue details, with safe wrapping of long English words. */
+.talks-list > li > div { min-width: 0; }
+.talks-list .entry-title, .talks-list .entry-detail {
+  text-align: justify;
+  text-align-last: left;
+  text-justify: inter-word;
+  hyphens: auto;
+  overflow-wrap: anywhere;
+  word-break: normal;
+}
