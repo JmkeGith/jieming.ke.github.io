@@ -20,22 +20,27 @@ a:focus-visible { outline: 2px solid var(--link); outline-offset: 4px; border-ra
 .skip-link:focus { top: 10px; }
 .masthead { border-bottom: 1px solid var(--line); }
 .masthead-inner { max-width: var(--page-width); margin: 0 auto; padding: 0 30px; min-height: 78px; display: flex; align-items: center; justify-content: space-between; gap: 30px; }
-.site-name { font-size: 17px; font-weight: 720; letter-spacing: -.025em; color: var(--heading); white-space: nowrap; text-decoration: none; }
-.site-name span { font-weight: 500; color: var(--muted); margin-left: 6px; }
+.site-name { font-size: 19px; font-weight: 720; letter-spacing: -.025em; color: var(--heading); white-space: nowrap; text-decoration: none; }
+.cn-name { font-family: SimHei, "Microsoft YaHei", "Noto Sans CJK SC", "PingFang SC", "Heiti SC", sans-serif; font-weight: 700; letter-spacing: 0; }
+.site-name .cn-name { color: inherit; margin-left: 5px; }
 nav ul { display: flex; align-items: center; flex-wrap: wrap; list-style: none; gap: 26px; padding: 0; margin: 0; }
-nav a { display: block; color: #52616d; font-size: 15px; font-weight: 500; text-decoration: none; padding: 26px 0 24px; border-bottom: 2px solid transparent; white-space: nowrap; }
+nav a { display: block; color: #52616d; font-size: 18px; font-weight: 500; text-decoration: none; padding: 25px 0 23px; border-bottom: 2px solid transparent; white-space: nowrap; }
 nav a:hover, nav a[aria-current="page"] { color: var(--link); }
 nav a[aria-current="page"] { border-color: var(--link); font-weight: 650; }
-.site-layout { max-width: var(--page-width); margin: 0 auto; display: grid; grid-template-columns: 220px minmax(0, 1fr); column-gap: 66px; padding: 48px 30px 64px; min-height: calc(100vh - 151px); align-items: start; }
-.author { padding-top: 6px; }
-.author-avatar { width: 144px; height: 144px; display: flex; align-items: center; justify-content: center; border-radius: 50%; background: var(--soft); border: 1px solid #dfe8eb; color: #587887; font-size: 43px; font-weight: 500; letter-spacing: -.07em; object-fit: cover; object-position: center 18%; }
-.author-name { font-size: 19px; line-height: 1.4; font-weight: 700; color: var(--heading); margin: 18px 0 4px; letter-spacing: -.025em; }
-.author-name span { font-size: 16px; font-weight: 500; }
-.author-role { color: var(--muted); font-size: 14.5px; line-height: 1.55; margin: 0 0 23px; }
-.author-links { list-style: none; padding: 0; margin: 0; color: var(--muted); font-size: 14px; line-height: 1.6; }
-.author-links li { margin: 11px 0; padding-left: 21px; position: relative; overflow-wrap: anywhere; }
-.author-links li::before { content: ''; position: absolute; left: 1px; width: 7px; height: 7px; border: 1px solid #81919b; border-radius: 50%; top: 8px; }
-.author-links a { color: #526978; text-decoration: none; }
+.site-layout { max-width: var(--page-width); margin: 0 auto; display: grid; grid-template-columns: 220px minmax(0, 1fr); column-gap: 66px; padding: 34px 30px 64px; min-height: calc(100vh - 151px); align-items: start; }
+.author { padding-top: 1px; color: #494e50; }
+.author-avatar { width: 144px; height: 144px; display: flex; align-items: center; justify-content: center; border-radius: 50%; background: var(--soft); border: 4px solid #fff; box-shadow: 0 0 0 1px #e6e9eb; color: #587887; font-size: 43px; font-weight: 500; letter-spacing: -.07em; object-fit: cover; object-position: center 18%; }
+.author-name { font-size: 19px; line-height: 1.25; font-weight: 700; color: #343a40; margin: 12px 0 7px; letter-spacing: -.025em; }
+.author-name .cn-name { font-size: 17px; font-weight: 700; }
+.author-role { color: #494e50; font-size: 14.5px; line-height: 1.45; margin: 0 0 14px; }
+.author-links { list-style: none; padding: 0; margin: 0; color: #494e50; font-size: 14px; line-height: 1.45; }
+.author-links li { display: flex; align-items: center; gap: 7px; margin: 0; padding: 3px 0; }
+.side-icon { flex: 0 0 17px; width: 17px; height: 17px; display: inline-flex; align-items: center; justify-content: center; color: #494e50; }
+.side-icon svg { display: block; width: 15px; height: 15px; }
+.side-icon-orcid { color: #a6ce39; }
+.side-icon-orcid svg { width: 16px; height: 16px; }
+.side-label { min-width: 0; overflow-wrap: anywhere; }
+.author-links a { color: inherit; text-decoration: none; }
 .author-links a:hover { text-decoration: underline; }
 main { min-width: 0; max-width: 885px; }
 h1, h2, h3 { color: var(--heading); letter-spacing: -.025em; }
@@ -76,23 +81,24 @@ p { margin: 0 0 17px; }
   .masthead-inner { gap: 8px; flex-wrap: wrap; padding-top: 14px; }
   .site-name { flex-basis: 100%; }
   nav ul { gap: 20px; }
-  nav a { padding: 12px 0 14px; font-size: 14px; }
+  nav a { padding: 12px 0 14px; font-size: 16px; }
   .site-layout { grid-template-columns: 185px minmax(0, 1fr); gap: 36px; padding-top: 35px; }
   .author-avatar { width: 120px; height: 120px; }
 }
 @media (max-width: 650px) {
   .masthead-inner { padding: 14px 20px 0; }
   nav ul { gap: 0 18px; }
-  nav a { padding: 8px 0 11px; font-size: 13px; }
+  nav a { padding: 8px 0 11px; font-size: 15px; }
   .site-layout { display: block; padding: 28px 20px 42px; }
   .author { display: grid; grid-template-columns: 82px minmax(0, 1fr); align-items: center; gap: 7px 16px; border-bottom: 1px solid var(--line); padding: 0 0 21px; margin-bottom: 26px; }
   .author-avatar { width: 82px; height: 82px; font-size: 29px; grid-row: 1 / 3; }
   .author-name { margin: 0; font-size: 17px; align-self: end; }
-  .author-name span { font-size: 14px; }
+  .author-name .cn-name { font-size: 15px; }
   .author-role { margin: 0; font-size: 13px; align-self: start; }
-  .author-links { grid-column: 1 / -1; display: flex; flex-wrap: wrap; gap: 4px 16px; margin-top: 8px; }
-  .author-links li { margin: 0; padding-left: 15px; font-size: 12.5px; }
-  .author-links li::before { width: 5px; height: 5px; top: 7px; }
+  .author-links { grid-column: 1 / -1; display: flex; flex-wrap: wrap; gap: 2px 14px; margin-top: 6px; }
+  .author-links li { margin: 0; padding: 2px 0; gap: 5px; font-size: 13px; }
+  .side-icon { flex-basis: 15px; width: 15px; height: 15px; }
+  .side-icon svg { width: 13px; height: 13px; }
   h1 { margin-bottom: 17px; }
   h2 { margin-top: 31px; font-size: 20px; }
   .intro { font-size: 16px; }
