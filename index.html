@@ -11,7 +11,10 @@
   <a class="skip-link" href="#main">Skip to content</a>
   <header class="masthead"><div class="masthead-inner">
     <a class="site-name" href="./">Jieming Ke <span class="cn-name" lang="zh-CN">柯杰铭</span></a>
-    <nav aria-label="Main navigation"><ul><li><a href="./" aria-current="page">Homepage</a></li><li><a href="./publications/">Publications</a></li><li><a href="./talks/">Talks</a></li><li><a href="./academic-services/">Academic Services</a></li><li><a href="./cv/">CV</a></li></ul></nav>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true" focusable="false"><path d="M4 6h16M4 12h16M4 18h16"/></svg><span>Menu</span>
+    </button>
+    <nav id="primary-nav" aria-label="Main navigation"><ul><li><a href="./" aria-current="page">Homepage</a></li><li><a href="./publications/">Publications</a></li><li><a href="./talks/">Talks</a></li><li><a href="./academic-services/">Academic Services</a></li><li><a href="./cv/">CV</a></li></ul></nav>
   </div></header>
   <div class="site-layout">
     <aside class="author" aria-label="Author information">
@@ -28,5 +31,23 @@
     </main>
   </div>
   <footer class="footer"><div class="footer-inner"><span>© 2026 Jieming Ke</span><span>Last updated December 2026</span></div></footer>
+  <script>(() => {
+  const button = document.querySelector('.nav-toggle');
+  const nav = document.getElementById('primary-nav');
+  if (!button || !nav) return;
+  const setOpen = (open) => {
+    button.setAttribute('aria-expanded', String(open));
+  };
+  button.addEventListener('click', () => setOpen(button.getAttribute('aria-expanded') !== 'true'));
+  nav.addEventListener('click', (event) => {
+    if (event.target.closest('a')) setOpen(false);
+  });
+  document.addEventListener('keydown', (event) => {
+    if (event.key === 'Escape' && button.getAttribute('aria-expanded') === 'true') {
+      setOpen(false);
+      button.focus();
+    }
+  });
+})();</script>
 </body>
 </html>
