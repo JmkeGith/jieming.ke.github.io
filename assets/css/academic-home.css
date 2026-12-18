@@ -150,14 +150,17 @@ p { margin: 0 0 17px; }
   .cv-content .time { margin-bottom: 3px; }
 }
 
-/* Justified talk titles and venue details, with safe wrapping of long English words. */
-.talks-list > li > div { min-width: 0; }
-.talks-list .entry-title, .talks-list .entry-detail {
+/* Justify the content column of every dated entry (CV, talks and teaching).
+   Leave dates and the final line naturally left-aligned. */
+.timed-list > li > div { min-width: 0; }
+.timed-list .entry-title, .timed-list .entry-detail {
   text-align: justify;
   text-align-last: left;
   text-justify: inter-word;
+  -webkit-hyphens: auto;
   hyphens: auto;
-  overflow-wrap: anywhere;
+  hyphenate-limit-chars: 6 3 3;
+  overflow-wrap: break-word;
   word-break: normal;
 }
 
